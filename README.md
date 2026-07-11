@@ -4,7 +4,7 @@ This is a from-scratch, minimal PyTorch implementation of **Deep Differentiable 
  
 Paper: [Deep Differentiable Logic Gate Networks](https://arxiv.org/abs/2210.08277) 
  
-I also wrote an accompanying [article](#) walking through the math and the implementation in detail:
+I also wrote an accompanying [article](#) walking through the math and the implementation in detail.
   
 ## Results
  
